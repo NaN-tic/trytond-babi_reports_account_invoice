@@ -569,3 +569,35 @@ msgstr "Any - Tercer - Mes"
 msgctxt "model:babi.report,name:invoice_year_paymenttype"
 msgid "Year - Payment Type"
 msgstr "Any - Tipus de pagament"
+
+msgctxt "model:babi.expression,name:account_invoice_line_invoice_type"
+msgid "Invoice Type"
+msgstr "Tipus de factura"
+
+msgctxt "model:babi.expression,name:account_invoice_type"
+msgid "Invoice Type"
+msgstr "Tipus de factura"
+
+msgctxt ""
+"model:babi.expression,name:commission_account_invoice_line_commission_percent"
+msgid "Commission (%)"
+msgstr "Comissió (%)"
+
+msgctxt ""
+"model:babi.expression,name:commission_account_invoice_line_commission_percent_over_margin"
+msgid "Margin (%) Over Sale"
+msgstr "Marge (%) sobre la venda"
+
+msgctxt ""
+"model:babi.expression,name:commission_account_invoice_line_cost_price"
+msgid "Cost Price"
+msgstr "Preu de cost"
+
+msgctxt "model:babi.expression,name:commission_account_invoice_line_margin"
+msgid "Margin"
+msgstr "Marge"
+
+msgctxt ""
+"model:babi.expression,name:commission_account_invoice_line_margin_percent"
+msgid "Commission (%) Over Margin"
+msgstr "Comissió (%) sobre el marge"
